@@ -2,5 +2,5 @@
 #   누구나 : 로그인한 사람 모두
 #   나만   : owner 에 적은 계정만
 #   아무도 : 아무도 못 씀 (나도)
-mode: 누구나
+mode: 아무도
 owner: b703bc2eadf5bbfa
